@@ -4,9 +4,7 @@ def euclidean_distance(x: list, y: list) -> float:
     """
     Returns the Euclidean distance as a Python float.
     """
-    # x = np.asarray(x, dtype=float)
-    # y = np.asarray(y, dtype=float)
+    x = np.asarray(x, dtype=float)
+    y = np.asarray(y, dtype=float)
 
-    # return float(np.sqrt(np.sum((x-y)**2)))
-
-    return np.linalg.norm(np.asarray(x) - np.asarray(y))
+    return float(np.sqrt(np.sum((x-y)**2)))
